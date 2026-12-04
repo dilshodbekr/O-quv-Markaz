@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-6%y4dwozcd6gif&7$yu)(@*v5(vh_235n1a7v1c%c5)i!8geo#
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['firstsite.uz']
+ALLOWED_HOSTS = [
+    'o-quv-markaz-4k8w.onrender.com',
+    'firstsite.uz',
+    'www.firstsite.uz',
+]
 
 
 # Application definition
