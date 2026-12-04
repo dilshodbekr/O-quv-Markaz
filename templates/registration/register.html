@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %}Ro'yxatdan o'tish - O'quv Markaz{% endblock %}
+
+{% block content %}
+<div style="max-width: 420px; margin: 40px auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border: 1px solid #eaeaea;">
+    <h2 style="margin-bottom: 20px; text-align: center; color: #111827;">Ro'yxatdan o'tish</h2>
+    
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        
+        <button type="submit" style="width: 100%; background: #4f46e5; color: white; padding: 12px; border: none; border-radius: 8px; font-weight: 500; cursor: pointer; margin-top: 15px;">Ro'yxatdan o'tish</button>
+    </form>
+    
+    <p style="text-align: center; margin-top: 20px; color: #6b7280; font-size: 14px;">
+        Hisobingiz bormi? <a href="{% url 'login' %}" style="color: #4f46e5; text-decoration: none; font-weight: 500;">Tizimga kirish</a>
+    </p>
+</div>
+{% endblock %}

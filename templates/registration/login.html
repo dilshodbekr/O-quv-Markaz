@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block title %}Tizimga kirish{% endblock %}
+
+{% block content %}
+<div style="max-width: 400px; margin: 50px auto; background: white; padding: 30px; border-radius: 12px; border: 1px solid #e5e5e5;">
+    <h2 style="margin-bottom: 20px;">Tizimga kirish</h2>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" style="width: 100%; padding: 10px; background: #2e7d6b; color: white; border: none; border-radius: 7px; font-weight: bold; cursor: pointer; margin-top: 15px;">Kirish</button>
+    </form>
+    <p style="text-align: center; margin-top: 15px; color: #6b7280; font-size: 14px;">
+    Hisobingiz yo'qmi? <a href="{% url 'register' %}" style="color: #4f46e5; text-decoration: none; font-weight: 500;">Ro'yxatdan o'tish</a>
+</p>
+</div>
+{% endblock %}
